@@ -1,12 +1,12 @@
 {
-  "source_run_id": "46560259859",
-  "source_ref": "refs/heads/master",
-  "source_repository": "winterinabluu/kpop-pulse",
-  "source_run_attempt": 1,
-  "schema_version": 1,
-  "expires_at": "2026-12-02T02:20:36Z",
   "youtube_mode": "disabled",
-  "source_sha": "92098b1cd85c42a26e91bdf7890c142e389cdd36",
-  "generated_at": "2026-12-01T02:20:36Z",
-  "artifact_id": "15445527106"
+  "source_run_id": "46797616692",
+  "expires_at": "2026-12-03T02:47:15Z",
+  "schema_version": 1,
+  "source_sha": "5ecae9b18f977eb3f6b214613356f65ce3026544",
+  "source_repository": "winterinabluu/kpop-pulse",
+  "source_ref": "refs/heads/master",
+  "generated_at": "2026-12-02T02:47:15Z",
+  "source_run_attempt": 1,
+  "artifact_id": "15564009055"
 }
